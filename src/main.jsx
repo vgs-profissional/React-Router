@@ -19,7 +19,6 @@ createRoot(document.getElementById('root')).render(
           <Route path={`blog-post`} element={<BlogPost />} />
         </Route>
       </Routes>
-      <BlogPost />
     </BrowserRouter>
   </StrictMode >,
 )
