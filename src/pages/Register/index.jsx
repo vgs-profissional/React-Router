@@ -19,7 +19,7 @@ import { useNavigate } from "react-router"
 
 export const Register = () => {
     const { register } = useAuth()
-    const { navigate } = useNavigate
+    const navigate = useNavigate()
     const onSubmit = (formData) => {
         const name = formData.get('name')
         const email = formData.get('email')
