@@ -4,7 +4,7 @@ import { useNavigate } from "react-router";
 import { Spinner } from "../Spinner";
 
 export const ProtectedRoute = ({ children }) => {
-    const { isLoading, isAuthenticated } = useAuth
+    const { isLoading, isAuthenticated } = useAuth()
     const navigate = useNavigate()
     useEffect(() => {
         if (!isLoading && !isAuthenticated) {
